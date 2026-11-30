@@ -419,12 +419,6 @@
       "ticker": "GRAB"
     },
     {
-      "description": "Butterfly Network Ord Shs Class A",
-      "priceCeiling": 40,
-      "priceFloor": 15,
-      "ticker": "BFLY"
-    },
-    {
       "description": "Square Inc",
       "priceCeiling": 250,
       "priceFloor": 100,
@@ -453,12 +447,6 @@
       "priceCeiling": 32,
       "priceFloor": 21,
       "ticker": "DXYZ"
-    },
-    {
-      "description": "Allogene Therapeutics",
-      "priceCeiling": 5.88,
-      "priceFloor": 2.33,
-      "ticker": "ALLO"
     },
     {
       "description": "Baidu Inc",
